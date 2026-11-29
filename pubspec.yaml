@@ -20,9 +20,15 @@ hooks:
       verbose: true
 
 renovate:
+  pre_build_extra_managers: regex
   pre_build_command: |
     set -e
     cd packages/sodium
-    dart run tool/libsodium/download.dart
+    dart run tool/libsodium/sync_libsodium_changes.dart
     dart run tool/libsodium/ffigen.dart
     dart run tool/libsodium/jsgen.dart
+  bump_rules:
+    - manager: regex
+      name: libsodium
+      bump: build
+      message: "Updated embedded libsodium binaries (stable archive {{newValue}})"

@@ -97,9 +97,7 @@ Future<void> _updateHashes(Archive archive) async {
   await hashesFile.writeAsString(
     const JsonEncoder.withIndent('  ').convert(newHashes),
   );
-  await Github.env.setOutput(
-    'modified-files',
-    multiline: true,
-    modifiedFiles.map((f) => '\n- $f').join(),
-  );
+  if (modifiedFiles.isEmpty) {
+    Github.logInfo('No hashed upstream files have been modified');
+  }
 }
