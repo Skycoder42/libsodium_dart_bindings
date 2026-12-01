@@ -12,7 +12,7 @@ dependencies:
   sodium: ^4.1.2
 
 dev_dependencies:
-  dart_test_tools: ^8.2.4
+  dart_test_tools: ^8.4.0+1
 
 cider:
   link_template:
