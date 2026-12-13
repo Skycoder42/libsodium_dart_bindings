@@ -137,5 +137,7 @@ jobs:
       contents: write
       pull-requests: write
       actions: write
+      checks: read
+      statuses: read
     with:
       needs: ${{ toJSON(needs) }}
