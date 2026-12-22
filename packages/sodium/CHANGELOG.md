@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.1.5+4] - 2026-12-22
+### Changed
+- Updated embedded libsodium binaries (stable archive 1.0.22-2026-12-21T11:46)
+
 ## [4.1.5+3] - 2026-12-18
 ### Changed
 - Updated embedded libsodium binaries (stable archive 1.0.22-2026-12-16T10:57)
@@ -436,6 +440,7 @@ changed, only the name of the getter. (#61)
 ### Added
 - Initial stable release
 
+[4.1.5+4]: https://github.com/Skycoder42/libsodium_dart_bindings/compare/sodium-v4.1.5+3...sodium-v4.1.5+4
 [4.1.5+3]: https://github.com/Skycoder42/libsodium_dart_bindings/compare/sodium-v4.1.5+2...sodium-v4.1.5+3
 [4.1.5+2]: https://github.com/Skycoder42/libsodium_dart_bindings/compare/sodium-v4.1.5+1...sodium-v4.1.5+2
 [4.1.5+1]: https://github.com/Skycoder42/libsodium_dart_bindings/compare/sodium-v4.1.5...sodium-v4.1.5+1
